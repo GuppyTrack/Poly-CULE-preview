@@ -8,16 +8,19 @@
 <p align="center">
   <img alt="status: in development" src="https://img.shields.io/badge/status-in%20active%20development-orange">
   <img alt="release: pre-release" src="https://img.shields.io/badge/release-not%20yet%20public-lightgrey">
-  <img alt="python" src="https://img.shields.io/badge/python-3.8+-blue">
+  <img alt="python" src="https://img.shields.io/badge/python-3.8-blue">
   <img alt="pytorch" src="https://img.shields.io/badge/PyTorch-GPU-ee4c2c">
 </p>
 
-<!-- VIDEO: drag poly-cule_tracking_example_30s.mp4 onto this line in the GitHub web editor;
-     GitHub replaces it with a https://github.com/user-attachments/assets/... link that plays inline. -->
+<!-- VIDEO: replace this comment with the video's https://github.com/user-attachments/assets/... URL on its own
+     line (GitHub renders it as an inline player). To get the URL: in the PUBLIC Poly-CULE-preview repo, open a new
+     issue, drag poly-cule_tracking_example_30s.mp4 into the comment box, copy the URL it inserts, then close the
+     tab without submitting. Use the same URL in both repos' READMEs (attachments uploaded in a private repo need
+     sign-in to view). -->
 
 <p align="center"><sub>Ten unmarked guppies tracked in 3D (30 s, real time). Left: one of three synchronized
 cameras with each animal's predicted skeleton projected into the view. Right: the reconstructed 3D poses.
-Each colour is one animal's identity, held through the whole clip. Development model, September 2026.</sub></p>
+Each colour is one animal's identity. Development model, September 2026.</sub></p>
 
 ---
 
