@@ -12,15 +12,25 @@
   <img alt="pytorch" src="https://img.shields.io/badge/PyTorch-GPU-ee4c2c">
 </p>
 
-<!-- VIDEO: replace this comment with the video's https://github.com/user-attachments/assets/... URL on its own
-     line (GitHub renders it as an inline player). To get the URL: in the PUBLIC Poly-CULE-preview repo, open a new
-     issue, drag poly-cule_tracking_example_30s.mp4 into the comment box, copy the URL it inserts, then close the
-     tab without submitting. Use the same URL in both repos' READMEs (attachments uploaded in a private repo need
-     sign-in to view). -->
+<!-- MEDIA: both files are GitHub attachments, not committed to git. To get their URLs: in the PUBLIC
+     Poly-CULE-preview repo, open a new issue, drag poly-cule_tracking_teaser.gif and
+     poly-cule_tracking_example_30s.mp4 into the comment box, copy the two https://github.com/user-attachments/...
+     URLs it inserts, then close the tab without submitting. Use the same URLs in both repos' READMEs
+     (attachments uploaded in a private repo need sign-in to view). -->
+<p align="center">
+  <img src="TEASER_GIF_URL" alt="Ten guppies tracked in 3D: camera view with projected skeletons beside the reconstructed 3D poses" width="100%">
+</p>
 
-<p align="center"><sub>Ten unmarked guppies tracked in 3D (30 s, real time). Left: one of three synchronized
+<p align="center"><sub>Ten unmarked guppies tracked in 3D (real time). Left: one of three synchronized
 cameras with each animal's predicted skeleton projected into the view. Right: the reconstructed 3D poses.
 Each colour is one animal's identity. Development model, September 2026.</sub></p>
+
+<details>
+<summary><b>▶ Full 30-second clip</b></summary>
+
+FULL_VIDEO_URL
+
+</details>
 
 ---
 
@@ -44,6 +54,7 @@ and replaces the parts of that workflow that depended on identifying animals by 
 <p align="center">
   <img src="assets/poly-cule_pipeline.png" alt="Poly-CULE pipeline: synced cameras feed three stages. 1 Where &amp; When: find each animal in every view with one network, combine views into one 3D point per animal, giving 3D tracks with gaps. 2 Who: a tracklet knitter links gaps by 3D motion, an appearance model learns each animal's look, or idtracker.ai; only flagged events go to human review. 3 What: a 3D CNN finds keypoints for each animal in its own volume, and a socially-aware graph network refines all animals together, giving 3D pose plus identity for every animal in every frame." width="100%">
 </p>
+<p align="center"><sub>The Poly-CULE pipeline. Guppy artwork by Jacelyn Shu.</sub></p>
 
 ## Pipeline
 
@@ -105,7 +116,7 @@ The idtracker.ai identity pathway uses:
   representation learning problem to increase accuracy and reduce tracking time. *eLife* 14:RP107602.
   [doi:10.7554/eLife.107602](https://doi.org/10.7554/eLife.107602)
 
-Annotation uses [Label3D](https://github.com/diegoaldarondo/Label3D). A citation for Poly-CULE itself will be
+Guppy artwork in the pipeline figure is by Jacelyn Shu. Annotation uses [Label3D](https://github.com/diegoaldarondo/Label3D). A citation for Poly-CULE itself will be
 added when the manuscript is available.
 
 ## License
