@@ -12,13 +12,10 @@
   <img alt="pytorch" src="https://img.shields.io/badge/PyTorch-GPU-ee4c2c">
 </p>
 
-<!-- MEDIA: both files are GitHub attachments, not committed to git. To get their URLs: in the PUBLIC
-     Poly-CULE-preview repo, open a new issue, drag poly-cule_tracking_teaser.gif and
-     poly-cule_tracking_example_30s.mp4 into the comment box, copy the two https://github.com/user-attachments/...
-     URLs it inserts, then close the tab without submitting. Use the same URLs in both repos' READMEs
-     (attachments uploaded in a private repo need sign-in to view). -->
+<!-- Media are GitHub attachments uploaded in the public Poly-CULE-preview repo (not committed to git);
+     copies in the lab's analysis_archive/poly-cule_readme_media_20261201/. -->
 <p align="center">
-  <img src="TEASER_GIF_URL" alt="Ten guppies tracked in 3D: camera view with projected skeletons beside the reconstructed 3D poses" width="100%">
+  <img src="https://github.com/user-attachments/assets/1dc3f915-bd7f-4dd5-990e-5fe4cb88a8fa" alt="Ten guppies tracked in 3D: camera view with projected skeletons beside the reconstructed 3D poses" width="100%">
 </p>
 
 <p align="center"><sub>Ten unmarked guppies tracked in 3D (real time). Left: one of three synchronized
@@ -28,7 +25,7 @@ Each colour is one animal's identity. Development model, September 2026.</sub></
 <details>
 <summary><b>▶ Full 30-second clip</b></summary>
 
-FULL_VIDEO_URL
+https://github.com/user-attachments/assets/f62b3762-88a9-4096-a624-77bdc7ba3a83
 
 </details>
 
